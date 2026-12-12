@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-11T13:13:59.437323</dc:date>
+    <dc:date>2026-12-12T13:20:33.257018</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,7 +35,7 @@ L 378 147.6
 L 378 10.8 
 L 10.8 10.8 
 z
-" clip-path="url(#pa4c9d76547)" style="fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p58a7e9bb28)" style="fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- Íñigo's GitHub stats -->
@@ -668,10 +668,41 @@ z
     </g>
    </g>
    <g id="text_4">
-    <!-- 10 -->
-    <g style="fill: #0969da" transform="translate(141.784375 91.595313) scale(0.2 -0.2)">
-     <use xlink:href="#DejaVuSans-Bold-14"/>
-     <use xlink:href="#DejaVuSans-Bold-13" transform="translate(69.578125 0)"/>
+    <!-- 9 -->
+    <g style="fill: #0969da" transform="translate(148.742188 91.595313) scale(0.2 -0.2)">
+     <defs>
+      <path id="DejaVuSans-Bold-1c" d="M 641 103 
+L 641 966 
+Q 928 831 1190 764 
+Q 1453 697 1709 697 
+Q 2247 697 2547 995 
+Q 2847 1294 2900 1881 
+Q 2688 1725 2447 1647 
+Q 2206 1569 1925 1569 
+Q 1209 1569 770 1986 
+Q 331 2403 331 3084 
+Q 331 3838 820 4291 
+Q 1309 4744 2131 4744 
+Q 3044 4744 3544 4128 
+Q 4044 3513 4044 2388 
+Q 4044 1231 3459 570 
+Q 2875 -91 1856 -91 
+Q 1528 -91 1228 -42 
+Q 928 6 641 103 
+z
+M 2125 2350 
+Q 2441 2350 2600 2554 
+Q 2759 2759 2759 3169 
+Q 2759 3575 2600 3781 
+Q 2441 3988 2125 3988 
+Q 1809 3988 1650 3781 
+Q 1491 3575 1491 3169 
+Q 1491 2759 1650 2554 
+Q 1809 2350 2125 2350 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-Bold-1c"/>
     </g>
    </g>
    <g id="text_5">
@@ -1010,7 +1041,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pa4c9d76547">
+  <clipPath id="p58a7e9bb28">
    <rect x="0" y="0" width="388.8" height="158.4"/>
   </clipPath>
  </defs>
